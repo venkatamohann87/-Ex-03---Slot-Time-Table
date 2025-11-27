@@ -1,9 +1,9 @@
-##Ex03 Time Table
+## Ex03 Time Table
 
-###AIM
+### AIM
 To write a html webpage page to display your slot timetable.
 
-###ALGORITHM
+### ALGORITHM
 STEP 1
 Create a Django-admin Interface.
 
@@ -22,7 +22,7 @@ Add your timetable using <td> tag.
 STEP 6
 Execute the program using runserver command.
 
-###PROGRAM:
+### PROGRAM:
 
 ```
 
@@ -50,7 +50,7 @@ Execute the program using runserver command.
 ```
 
 
-###output:
+### output:
 <img width="632" height="458" alt="Screenshot 2025-11-27 094654" src="https://github.com/user-attachments/assets/31a58505-0e4e-4a9a-81f9-a4e6439b0baa" />
 
 
